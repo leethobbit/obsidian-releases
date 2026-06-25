@@ -35733,5 +35733,12 @@
     "author": "InkClaw",
     "description": "Sync notes you forwarded to Inklaw (auto-transcribed and polished) into your vault, with media attachments. Works on desktop and mobile. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "jsjixu/obsidian-inklaw-sync"
+  },
+  {
+    "id": "inkswell",
+    "name": "Inkswell",
+    "author": "Dan King",
+    "description": "A complete workbench for novelists. Plan with beat sheets and a story bible, draft with sprints and goals, revise with an audit toolkit, and prepare to publish.",
+    "repo": "leethobbit/obsidian-inkswell-plugin"
   }
 ]
